@@ -1,9 +1,9 @@
 
 package lab7.gui;
 
-import javax.swing.*;
-import javax.swing.border.*;
-import java.awt.*;
+import javax.swing.*;//for GUI components
+import javax.swing.border.*;//for borders
+import java.awt.*; //layout manager, color, font, dimension
 
 import lab7.EmployeeManager;
 
@@ -31,8 +31,8 @@ public class LoginFrame extends JFrame {
             new Font("Trebuchet MS", Font.BOLD, 16);
 
     // el inputs
-    private JTextField usernameField;
-    private JPasswordField passwordField;
+    private JTextField usernameField; // text field for username input
+    private JPasswordField passwordField; // password field is a special type of text field that hides the input
 
     // buttons
     private JButton loginButton;
@@ -49,19 +49,19 @@ public class LoginFrame extends JFrame {
         // window display
         setTitle("Employee Management System");
         setSize(750, 550);
-        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-        setLocationRelativeTo(null);
+        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE); //close the program when the window is closed
+        setLocationRelativeTo(null); // center the window on the screen
         setResizable(false);
 
         // the main background
-        JPanel mainPanel = new JPanel(new GridBagLayout());
+        JPanel mainPanel = new JPanel(new GridBagLayout()); // use GridBagLayout to center the login card
         mainPanel.setBackground(BACKGROUND);
 
         // goz2 el login 
         JPanel loginCard = new JPanel();
 
         loginCard.setLayout(
-                new BoxLayout(loginCard, BoxLayout.Y_AXIS)
+                new BoxLayout(loginCard, BoxLayout.Y_AXIS) //add components vertically
         );
 
         loginCard.setBackground(CARD);
