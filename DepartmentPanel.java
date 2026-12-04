@@ -79,7 +79,7 @@ public class DepartmentPanel extends JPanel {
             new EmptyBorder(15, 20, 15, 20)
         ));
 
-        GridBagConstraints gbc = new GridBagConstraints();
+        GridBagConstraints gbc = new GridBagConstraints(); //rules for how components are laid out in the grid layout 
         gbc.insets = new Insets(8, 10, 8, 10);
         gbc.fill = GridBagConstraints.HORIZONTAL;
 
