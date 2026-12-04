@@ -1,4 +1,4 @@
-
+package lab7;
 public class Department {
 
     private int departmentId;
