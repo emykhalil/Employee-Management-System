@@ -36,7 +36,7 @@ public class MainDashboardFrame extends JFrame {
 
         setTitle("Employee Management System");
         setSize(1100, 700);
-        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE); //close the program when the window is closed
         setLocationRelativeTo(null);
         setMinimumSize(new Dimension(900, 600));
 
@@ -46,7 +46,7 @@ public class MainDashboardFrame extends JFrame {
         // Create sidebar and content area
         add(createSidebar(), BorderLayout.WEST);
 
-        cardLayout = new CardLayout();
+        cardLayout = new CardLayout(); //card layout to switch between pages
         contentPanel = new JPanel(cardLayout);
         contentPanel.setBackground(BACKGROUND);
 
