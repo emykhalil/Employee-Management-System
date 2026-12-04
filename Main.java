@@ -13,7 +13,7 @@ public class Main {
 
     public static void main(String[] args) {
 
-        SwingUtilities.invokeLater(() -> {
+        SwingUtilities.invokeLater(() -> {  //run EDT thread when GUI is ready
 
             // Create file handler
             FileHandler fileHandler = new FileHandler();
@@ -26,7 +26,7 @@ public class Main {
                 fileHandler.loadDepartments();
 
             // Create backend manager
-            EmployeeManager employeeManager =
+            EmployeeManager employeeManager = //creates one main boss/coordinator
                 new EmployeeManager(
                     employees,
                     departments,
