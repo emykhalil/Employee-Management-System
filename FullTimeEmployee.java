@@ -1,14 +1,4 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package lab7;
-
-/**
- *
- * @author Lenovo
- */
-
 public class FullTimeEmployee extends Employee {
 
     private double basicSalary;
@@ -20,10 +10,9 @@ public class FullTimeEmployee extends Employee {
 
         super(id, fullName, age, department, position);
 
-        this.basicSalary = basicSalary;
-        this.bonus = bonus;
+        setBasicSalary(basicSalary);
+        setBonus(bonus);
     }
-
 
     public double getBasicSalary() {
         return basicSalary;
@@ -34,11 +23,15 @@ public class FullTimeEmployee extends Employee {
     }
 
     public void setBasicSalary(double basicSalary) {
-        this.basicSalary = basicSalary;
+        if (Double.isFinite(basicSalary) && basicSalary >= 0) {
+            this.basicSalary = basicSalary;
+        }
     }
 
     public void setBonus(double bonus) {
-        this.bonus = bonus;
+        if (Double.isFinite(bonus) && bonus >= 0) {
+            this.bonus = bonus;
+        }
     }
 
     @Override
