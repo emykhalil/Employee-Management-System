@@ -59,7 +59,7 @@ public class ViewEmployeesFrame extends JPanel {
         };
 
         // Create a non-editable table model
-        tableModel = new DefaultTableModel(columns, 0) {
+        tableModel = new DefaultTableModel(columns, 0) { //makes all cells read only 
 
             @Override
             public boolean isCellEditable(int row, int column) {
